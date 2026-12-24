@@ -1,0 +1,1 @@
+From https://github.com/FeedHive/ai-slop-detector @ 95d5507 (skills/ai-slop-detector)
