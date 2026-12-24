@@ -1,0 +1,4 @@
+Vendored from https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+Commit: 813772fca40395c162d07851e652ce9f01d1c0f1
+Path: .claude/skills/ui-ux-pro-max
+Copied: 2026-12-24 (unmodified)
