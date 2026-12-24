@@ -1,0 +1,1 @@
+From https://github.com/AgriciDaniel/claude-ads @ c2b4bd3 (plugins/paid-ads/skills/ads-setup)

@@ -1,0 +1,1 @@
+From https://github.com/D4Vinci/Scrapling @ 5ada7ab (agent-skill/Scrapling-Skill)
